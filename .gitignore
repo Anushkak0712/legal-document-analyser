@@ -1,0 +1,9 @@
+# Environment
+backend/.env
+
+# Virtual environment
+backend/venv/
+
+# Python cache
+backend/**/__pycache__/
+backend/**/*.pyc

@@ -1,0 +1,11 @@
+langchain
+langchain-text-splitters
+langchain-community
+langgraph
+langchain-huggingface
+langchain-chroma
+pytesseract
+pdf2image
+sentence-transformers
+poppler-utils
+langchain-pinecone
